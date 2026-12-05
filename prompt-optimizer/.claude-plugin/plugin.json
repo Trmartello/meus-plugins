@@ -1,0 +1,33 @@
+{
+  "name": "prompt-optimizer",
+  "version": "0.2.0",
+  "author": { "name": "Trmartello", "url": "https://github.com/Trmartello" },
+  "description": "Identifica a intenção de cada mensagem e a reescreve como um prompt claro, específico e sem redundâncias antes da execução",
+  "userConfig": {
+    "enabled": {
+      "type": "boolean",
+      "title": "Otimizar prompts",
+      "description": "Liga ou desliga a reescrita das mensagens antes da execução.",
+      "default": true
+    },
+    "model": {
+      "type": "string",
+      "title": "Modelo da reescrita",
+      "description": "Modelo que só reescreve a mensagem; a execução fica sempre com o modelo selecionado na sessão. Haiku 5.5 é o mais rápido e barato.",
+      "options": ["claude-haiku-5-5", "claude-sonnet-5-5", "claude-opus-5-5"],
+      "default": "claude-haiku-5-5"
+    },
+    "minChars": {
+      "type": "number",
+      "title": "Tamanho mínimo",
+      "description": "Mensagens mais curtas que isso (em caracteres) seguem sem reescrita.",
+      "default": 60
+    },
+    "bypassPrefix": {
+      "type": "string",
+      "title": "Prefixo para enviar sem reescrita",
+      "description": "Comece a mensagem com este prefixo para enviá-la exatamente como escrita (o prefixo é removido).",
+      "default": "!!"
+    }
+  }
+}
