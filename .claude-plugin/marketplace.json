@@ -1,0 +1,12 @@
+{
+  "name": "meus-plugins",
+  "owner": { "name": "Trmartello" },
+  "metadata": { "description": "Plugins do Claude Code de Trmartello" },
+  "plugins": [
+    {
+      "name": "prompt-optimizer",
+      "source": "./prompt-optimizer",
+      "description": "Identifica a intenção de cada mensagem e a reescreve como um prompt claro e sem redundâncias antes da execução"
+    }
+  ]
+}
